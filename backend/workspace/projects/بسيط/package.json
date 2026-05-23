@@ -1,0 +1,8 @@
+{
+  "name": "\u0628\u0633\u064a\u0637",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}

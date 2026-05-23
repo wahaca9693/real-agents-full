@@ -1,0 +1,62 @@
+{
+  "users": [
+    {
+      "id": "user_1779543350.828144",
+      "name": "\u0623\u062d\u0645\u062f",
+      "email": "test@example.com",
+      "password": "$argon2id$v=19$m=65536,t=3,p=4$4rDa7/vEaiPBRE1GSjkLVQ$m4v76bHR0JCY8fkS/24z0vMn5qX9nmpFSUX5hOVfkcU",
+      "phone": null,
+      "is_verified": true,
+      "is_active": true,
+      "created_at": "2026-05-23T13:35:50.885956",
+      "updated_at": "2026-05-23T13:35:59.478923",
+      "verification_attempts": 0,
+      "login_count": 1,
+      "last_login": "2026-05-23T13:36:03.816625"
+    },
+    {
+      "id": "user_1779543566.069148",
+      "name": "\u062e\u0627\u0644\u062f \u0627\u0644\u0639\u0645\u0631\u064a",
+      "email": "khaled@example.com",
+      "password": "$argon2id$v=19$m=65536,t=3,p=4$b3vZKZbwxGw4oRen+EllgA$8hTZPimbTxzkh04oGLBve2Kjw3sHKOsiT8/qXFpRU2I",
+      "phone": null,
+      "is_verified": true,
+      "is_active": true,
+      "created_at": "2026-05-23T13:39:26.126140",
+      "updated_at": "2026-05-23T13:39:30.937153",
+      "verification_attempts": 0,
+      "login_count": 1,
+      "last_login": "2026-05-23T13:39:44.048331"
+    },
+    {
+      "id": "user_1779544785.444409",
+      "name": "\u0633\u0627\u0631\u0629 \u0623\u062d\u0645\u062f",
+      "email": "sara@demo.com",
+      "password": "$argon2id$v=19$m=65536,t=3,p=4$VGGPosLj/aOY2W035WcH0w$FHtEOXhBGRIR7xcaJsqgTeN4KSRnZpdaqPVJEZsUGy4",
+      "phone": null,
+      "is_verified": true,
+      "is_active": true,
+      "created_at": "2026-05-23T13:59:45.506592",
+      "updated_at": "2026-05-23T14:00:02.517375",
+      "verification_attempts": 0,
+      "login_count": 0,
+      "last_login": null
+    },
+    {
+      "id": "user_1779544814.760371",
+      "name": "\u0645\u0633\u062a\u062e\u062f\u0645 \u062c\u062f\u064a\u062f",
+      "email": "2015qpwpeprp@gmail.com",
+      "password": "$argon2id$v=19$m=65536,t=3,p=4$bF+CFqDAEl++O+HrmdxhXQ$+4Yw0ZevNt3nfSlk4QybaM4TCZ7Wyh32oWp/ziJ5cKA",
+      "phone": null,
+      "is_verified": true,
+      "is_active": true,
+      "created_at": "2026-05-23T14:00:14.828115",
+      "updated_at": "2026-05-23T14:02:32.557832",
+      "verification_attempts": 0,
+      "login_count": 1,
+      "last_login": "2026-05-23T14:02:23.835103"
+    }
+  ],
+  "verification_codes": {},
+  "sessions": []
+}

@@ -1,0 +1,34 @@
+# Real Agents Dependencies
+
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+
+# HTTP Client
+aiohttp==3.9.1
+httpx==0.25.2
+requests==2.31.0
+
+# System
+psutil==5.9.6
+
+# Configuration
+pyyaml==6.0.1
+python-dotenv==1.0.0
+
+# Logging
+loguru==0.7.2
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0  # JWT tokens
+passlib[bcrypt]==1.7.4            # Password hashing
+bcrypt==4.1.2                     # Bcrypt
+
+# Email Verification
+resend==0.9.0                      # Email service
+redis==5.0.1                       # Cache for verification codes
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
